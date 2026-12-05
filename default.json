@@ -1,6 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "description": "Shared Renovate preset for kneu-messenger-pigeon Go repositories. Usage: {\"extends\": [\"github>kneu-messenger-pigeon/github-workflows\"]}",
+  "enabled": false,
+  "description": "Shared Renovate preset for kneu-messenger-pigeon Go repositories. Usage: {\"extends\": [\"github>kneu-messenger-pigeon/github-workflows\"]} PAUSED (enabled: false) while the repositories move into the kneu-messenger-pigeon/pigeon monorepo.",
   "extends": ["config:recommended", "schedule:weekly"],
   "timezone": "Europe/Kyiv",
   "labels": ["dependencies"],
